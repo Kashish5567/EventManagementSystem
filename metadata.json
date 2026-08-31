@@ -1,0 +1,7 @@
+{
+  "name": "CampusSeva - NCC & NSS Digital Activity Management Platform",
+  "description": "Modern university platform to discover, register, track attendance, and issue verified digital certificates for NCC and NSS student activities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
